@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">todo list</h1>
+        
+        <div class="input-section">
+            <div class="todo-input-wrapper">
+                <input 
+                    type="text" 
+                    id="todoInput" 
+                    class="todo-input" 
+                    placeholder="new todo"
+                >
+                <button id="addButton" class="add-button">Add</button>
+            </div>
+            
+            <textarea 
+                id="descriptionInput" 
+                class="description-input" 
+                placeholder="description"
+                rows="4"
+            ></textarea>
+        </div>
+        
+        <div id="todoList" class="todo-list">
+            <!-- Todo items will be added here -->
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
